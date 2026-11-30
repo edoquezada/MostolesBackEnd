@@ -246,6 +246,7 @@ END$$
 DELIMITER ;
 
 CALL `test`.`ejemplo_bucle_while`(@tope, @suma);
+select @suma;
 
 
 
